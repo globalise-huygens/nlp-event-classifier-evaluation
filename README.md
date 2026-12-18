@@ -17,3 +17,7 @@ All classifiers evaluated were uploaded to Huggingface:
 - https://huggingface.co/collections/StellaVerkijk/event-classifiers-trained-on-synthetically-augmented-data
 
 The code that was used to fine-tune these models is published here: https://github.com/globalise-huygens/nlp-event-finetuning-experts
+
+## Publication
+
+This code is used in the paper "ROBE: Reversed-Order-Biased-Experts for Extracting Extreme Long-tail Events from Historical Texts" by Stella Verkijk and Piek Vossen (2026) available at https://ceur-ws.org/Vol-4340/paper21.pdf
